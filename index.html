@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبد الرحمن | Portfolio</title>
+<meta name="description" content="عبد الرحمن، مصمم هويات بصرية وشعارات وموشن. شوف الأعمال وراسلني لمشروعك القادم.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="عبد الرحمن | Portfolio">
+<meta property="og:description" content="هويات بصرية · شعارات · موشن">
+<meta property="og:image" content="https://abdarabya55-spec.github.io/portfolio/img/share.jpg">
+<link rel="icon" href="img/avatar.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: paper page, navy ink, gold accent taken from the designer's own mark. One scroll-driven idea: work drifts past giant Arabic titles. */
+:root{--paper:#f1f1ec;--ink:#0c1a3a;--navy:#0a1531;--gold:#b08427;--gold-hi:#e2b85c;--mute:#566080;--line:rgba(12,26,58,.16);
+--display:"Alexandria","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+--gut:clamp(16px,4.5vw,56px);--p:0;--sy:0;--mx:0;--my:0;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.75 var(--body)}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h2{font:900 clamp(40px,8.5vw,112px)/1.12 var(--display);text-wrap:balance}
+.lat{font-family:var(--display);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:12px;direction:ltr;unicode-bidi:isolate}
+:focus-visible{outline:3px solid var(--gold-hi);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font:500 16px/1.2 var(--display);text-decoration:none;border:1.5px solid var(--ink);transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.fill{background:var(--ink);color:var(--paper)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;overflow:clip}
+.nav{position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--gut)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:28px;font:500 15px var(--display)}
+.nav ul a{text-decoration:none;border-bottom:1.5px solid transparent;padding-bottom:3px}
+.nav ul a:hover{border-color:var(--gold)}
+.nav .btn{padding:9px 18px;font-size:14px}
+.hstage{position:relative;min-height:clamp(640px,86svh,880px);display:grid;place-items:center;text-align:center;padding:150px var(--gut) 150px}
+.htext{position:relative;z-index:2;display:grid;justify-items:center;gap:14px}
+.hero h1{font:900 clamp(64px,22vw,140px)/1.02 var(--display)}
+.hero h1 span{display:block}
+.hero h1 span:last-child{color:var(--gold)}
+.hsub{font:500 clamp(18px,2.4vw,26px)/1.5 var(--display);max-width:22ch;text-wrap:balance}
+.hmeta{color:var(--mute);font-size:14px}
+.hcta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:8px}
+.fl{position:absolute;z-index:1;width:var(--w);will-change:transform;
+ transform:translate3d(calc(var(--mx)*var(--d)*1px),calc(var(--sy)*var(--k)*-1px + var(--my)*var(--d)*1px),0) rotate(var(--r))}
+.fl img{width:100%;height:auto;border-radius:14px;box-shadow:0 22px 44px -18px rgba(12,26,58,.5);animation:bob var(--t) ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(1.2deg)}}
+.f1{--w:20vw;--r:-8deg;--k:.34;--d:14;--t:7s;left:7%;top:4px}
+.f2{--w:28vw;--r:7deg;--k:.16;--d:-9;--t:9s;right:6%;top:10px}
+.f3{--w:28vw;--r:6deg;--k:.5;--d:-16;--t:8s;left:5%;bottom:8px}
+.f4{--w:24vw;--r:-6deg;--k:.26;--d:11;--t:10s;right:7%;bottom:18px}
+@media (min-width:800px){
+ .nav ul{display:flex}
+ .hstage{padding:50px var(--gut) 90px}
+ .hero h1{font-size:clamp(104px,14vw,236px)}
+ .hero h1 span{display:inline}
+ .f1{--w:clamp(120px,12vw,200px);left:5%;top:2%}
+ .f2{--w:clamp(150px,15vw,240px);right:5%;top:0}
+ .f3{--w:clamp(150px,15vw,230px);left:13%;bottom:2%}
+ .f4{--w:clamp(130px,13vw,200px);right:14%;bottom:5%}
+}
+</style>
+<header class="hero" id="top">
+  <nav class="nav" aria-label="التنقل الرئيسي">
+    <a class="brand" href="#top"><img src="img/avatar.webp" width="240" height="240" alt="شعار abd.design"><span class="lat">abd.design</span></a>
+    <ul>
+      <li><a href="#identities">هويات</a></li>
+      <li><a href="#logos">شعارات</a></li>
+      <li><a href="#motion">موشن</a></li>
+      <li><a href="#services">خدمات</a></li>
+    </ul>
+    <a class="btn fill" href="https://ig.me/m/abd.design.24">راسلني</a>
+  </nav>
+  <div class="hstage">
+    <div class="fl f1"><img src="img/akkeel.webp" width="450" height="800" alt="شعار أكّيل"></div>
+    <div class="fl f2"><img src="img/milaa.webp" width="800" height="1000" alt="شعار MILAA"></div>
+    <div class="fl f3"><img src="img/janat.webp" width="800" height="988" alt="هوية JANAT"></div>
+    <div class="fl f4"><img src="img/turath.webp" width="800" height="988" alt="هوية TURATH"></div>
+    <div class="htext">
+      <p class="lat">Logo · Branding · Motion</p>
+      <h1><span>عبد</span> <span>الرحمن</span></h1>
+      <p class="hsub">أصمم هويات بصرية تخلّي براندك مميز</p>
+      <p class="hmeta">مصمم جرافيك · <span dir="ltr">+9K</span> متابع على إنستغرام</p>
+      <div class="hcta">
+        <a class="btn fill" href="#archive">شوف الأعمال</a>
+        <a class="btn" href="https://www.instagram.com/abd.design.24/" dir="ltr">@abd.design.24</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ VISUAL ARCHIVE (scatter) ============ -->
+<style>
+.archive{height:clamp(1300px,240svh,2300px);position:relative}
+.astage{position:sticky;top:0;height:clamp(560px,100svh,940px);overflow:hidden;display:grid;place-items:center}
+.atitle{position:relative;z-index:2;direction:ltr;display:grid;width:max-content;max-width:calc(100vw - 2*var(--gut));transform:scale(calc(1 + var(--p)*.06))}
+.atitle h2{position:relative;padding:.5em 0;font:900 clamp(44px,13vw,190px)/.86 var(--display);letter-spacing:-.02em;white-space:nowrap}
+.atitle .main{position:relative;z-index:2;display:block}
+.atitle .main em{font-style:normal;color:var(--gold)}
+.atitle .ghost{position:absolute;left:0;top:.5em;z-index:1;color:transparent;-webkit-text-stroke:clamp(1px,.16vw,2px) rgba(12,26,58,.4);will-change:transform}
+.atitle .g1{transform:translateY(calc((-.34 - var(--p)*.3)*1em))}
+.atitle .g2{transform:translateY(calc((.34 + var(--p)*.3)*1em))}
+.arow{display:flex;align-items:center;gap:clamp(8px,1.4vw,16px);font:500 clamp(10px,1.05vw,14px) var(--display);letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.arow i{flex:1;min-width:14px;height:1.5px;background:var(--ink);opacity:.45}
+.arow .ar{letter-spacing:0;font-size:1.2em}
+.arow b{font-weight:500;color:var(--gold)}
+.sc{position:absolute;left:var(--x);top:var(--y);z-index:var(--z,1);width:calc(var(--s)*clamp(120px,27vw,290px));will-change:transform;
+ transform:translate(-50%,-50%) translate3d(0,calc(var(--p)*var(--k)*-1vh),0) rotate(calc(var(--r) + var(--p)*var(--t)))}
+.sc img{width:100%;height:auto;border-radius:12px;box-shadow:0 20px 40px -20px rgba(12,26,58,.55)}
+</style>
+<section class="archive" id="archive" data-scroll>
+  <div class="astage">
+    <div class="atitle">
+      <div class="arow"><b>(01)</b><i></i><span>Selected work</span></div>
+      <h2 aria-label="Portfolio"><span class="ghost g1" aria-hidden="true">PORTFOLIO</span><span class="main">PORT<em>FOLIO</em></span><span class="ghost g2" aria-hidden="true">PORTFOLIO</span></h2>
+      <div class="arow"><span>Logo · Branding · Motion</span><i></i><span class="ar" dir="rtl" lang="ar">أعمال مختارة</span></div>
+    </div>
+    <div class="sc" style="--x:14%;--y:15%;--s:1.05;--r:-7deg;--k:60;--t:8deg"><img src="img/ruqy.webp" width="398" height="398" alt="هوية RUQY" loading="lazy"></div>
+    <div class="sc" style="--x:85%;--y:12%;--s:.9;--r:6deg;--k:95;--t:-10deg"><img src="img/zmord.webp" width="398" height="398" alt="هوية ZMORD" loading="lazy"></div>
+    <div class="sc" style="--x:50%;--y:7%;--s:.68;--r:3deg;--k:40;--t:6deg"><img src="img/diraz.webp" width="398" height="398" alt="هوية DIRAZ" loading="lazy"></div>
+    <div class="sc" style="--x:91%;--y:45%;--s:.8;--r:-5deg;--k:75;--t:9deg"><img src="img/zouin.webp" width="398" height="398" alt="هوية ZOUIN" loading="lazy"></div>
+    <div class="sc" style="--x:8%;--y:50%;--s:.85;--r:8deg;--k:110;--t:-8deg"><img src="img/matcha.webp" width="398" height="398" alt="هوية MATCHA" loading="lazy"></div>
+    <div class="sc" style="--x:22%;--y:85%;--s:1;--r:5deg;--k:50;--t:-6deg"><img src="img/althaqafa.webp" width="398" height="398" alt="هوية ALTHAQAFA" loading="lazy"></div>
+    <div class="sc" style="--x:79%;--y:83%;--s:1.1;--r:-6deg;--k:85;--t:10deg"><img src="img/yaman.webp" width="398" height="398" alt="هوية YAMAN" loading="lazy"></div>
+    <div class="sc" style="--x:52%;--y:93%;--s:.72;--r:-3deg;--k:65;--t:5deg"><img src="img/cakesmith.webp" width="398" height="398" alt="هوية Cakesmith" loading="lazy"></div>
+    <div class="sc" style="--x:31%;--y:29%;--s:.58;--r:10deg;--k:120;--t:-12deg;--z:3"><img src="img/nabella.webp" width="398" height="398" alt="هوية NABELLA" loading="lazy"></div>
+    <div class="sc" style="--x:69%;--y:68%;--s:.62;--r:-9deg;--k:100;--t:12deg;--z:3"><img src="img/candle.webp" width="398" height="398" alt="هوية Candle Charm" loading="lazy"></div>
+    <div class="sc" style="--x:67%;--y:25%;--s:.56;--r:4deg;--k:70;--t:-7deg"><img src="img/baby.webp" width="398" height="398" alt="هوية متجر أطفال" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ============ IDENTITIES (slides) ============ -->
+<style>
+.sec{padding:clamp(64px,10vw,140px) 0}
+.shead{padding:0 var(--gut);display:grid;justify-items:start;gap:14px;margin-bottom:clamp(28px,4vw,56px)}
+.shead p{max-width:46ch;color:var(--mute);font-size:clamp(16px,1.6vw,19px)}
+.rail{display:flex;gap:clamp(14px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--gut) 22px;scrollbar-width:none;overscroll-behavior-x:contain}
+.rail::-webkit-scrollbar{display:none}
+.slide{flex:0 0 auto;min-width:0;width:min(84vw,400px);scroll-snap-align:center;border-radius:26px;overflow:hidden;background:var(--bg);color:var(--fg);display:flex;flex-direction:column}
+.slide .pic{aspect-ratio:4/5;overflow:hidden}
+.slide .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.slide:hover .pic img{transform:scale(1.04)}
+.slide .txt{padding:22px 22px 26px;display:grid;gap:8px;align-content:start}
+.slide .no{font:300 15px var(--display);opacity:.75;direction:ltr;text-align:right}
+.slide h3{font:900 clamp(34px,5vw,64px)/1.1 var(--display);direction:ltr;text-align:right}
+.slide .ar{font:500 18px var(--display)}
+.slide .q{font-size:16px;line-height:1.7;opacity:.92;max-width:34ch}
+.slide .go{margin-top:10px;justify-self:start;border-color:currentColor;font-size:14px;padding:11px 18px}
+.ctrl{display:flex;align-items:center;gap:14px;padding:6px var(--gut) 0}
+.ctrl button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:none;color:var(--ink);font:500 20px var(--display);cursor:pointer;transition:background .2s,color .2s}
+.ctrl button:hover{background:var(--ink);color:var(--paper)}
+.ctrl .count{font:500 14px var(--display);direction:ltr;min-width:64px;font-variant-numeric:tabular-nums}
+.ctrl .bar{flex:1;height:2px;background:var(--line);position:relative;max-width:420px}
+.ctrl .bar i{position:absolute;inset:0;background:var(--ink);transform-origin:right;transform:scaleX(var(--f,.16));transition:transform .3s}
+@media (min-width:860px){
+ .slide{flex-direction:row;width:auto}
+ .slide .pic{height:clamp(400px,64vh,580px);aspect-ratio:var(--ar)}
+ .slide .txt{width:clamp(300px,28vw,400px);padding:34px 32px;align-content:end}
+}
+</style>
+<section class="sec" id="identities">
+  <div class="shead">
+    <p class="lat">Brand identities</p>
+    <h2>هويات بصرية</h2>
+    <p>كل مشروع فكرة، وكل هوية إلها شخصية، وكل تفصيل إله سبب.</p>
+  </div>
+  <div class="rail" id="rail-id" tabindex="0" aria-label="سلايدات الهويات البصرية">
+    <article class="slide" style="--bg:#651e2a;--fg:#f3ead9;--ar:.8">
+      <div class="pic"><img src="img/milaa.webp" width="800" height="1000" alt="شعار MILAA بخط عربي حر على خلفية عنابية" loading="lazy"></div>
+      <div class="txt"><span class="no">01 / 06</span><h3>MILAA</h3><span class="ar">شعار وهوية</span>
+        <p class="q">التصميم مش مجرد شكل جميل، هو إحساس بتشوفه قبل ما تقرأه.</p>
+        <a class="btn go" href="https://www.instagram.com/p/DgciaLkjWyd/">شوف المشروع على إنستغرام ↖</a></div>
+    </article>
+    <article class="slide" style="--bg:#1d4636;--fg:#f2ede3;--ar:.81">
+      <div class="pic"><img src="img/janat.webp" width="800" height="988" alt="هوية JANAT: شعار كوفي أخضر مع بطاقات وعلب" loading="lazy"></div>
+      <div class="txt"><span class="no">02 / 06</span><h3>JANAT</h3><span class="ar">جنات · هوية بصرية وموشن</span>
+        <p class="q">الحروف مش مجرد أشكال. كل خط، كل انحناءة، وكل حركة وراها فكرة.</p>
+        <a class="btn go" href="https://www.instagram.com/p/Df92UDktvsY/">شوف المشروع على إنستغرام ↖</a></div>
+    </article>
+    <article class="slide" style="--bg:#8f3f20;--fg:#f6ead6;--ar:.81">
+      <div class="pic"><img src="img/turath.webp" width="800" height="988" alt="هوية TURATH: شعار كوفي مربع مع لافتة وكوب وكيس" loading="lazy"></div>
+      <div class="txt"><span class="no">03 / 06</span><h3>TURATH</h3><span class="ar">تُراث · هوية بصرية</span>
+        <p class="q">من أصالة الماضي، لهوية بروح الحاضر. من زمان، وعلى أصوله.</p>
+        <a class="btn go" href="https://www.instagram.com/p/DgIRyXttvvM/">شوف المشروع على إنستغرام ↖</a></div>
+    </article>
+    <article class="slide" style="--bg:#fdc41f;--fg:#6f0c11;--ar:.6">
+      <div class="pic"><img src="img/akkeel.webp" width="450" height="800" alt="شعار أكّيل: شخصية كرتونية حمراء تأكل برغر" loading="lazy"></div>
+      <div class="txt"><span class="no">04 / 06</span><h3>AKKEEL</h3><span class="ar">أكّيل · شخصية وشعار</span>
+        <p class="q">للأكل أصول، وللجوع حلول. شخصية مرحة، قريبة من الناس، وتعكس متعة الأكل قبل أول لقمة.</p>
+        <a class="btn go" href="https://www.instagram.com/reel/DgvG17DNX0G/">شوف المشروع على إنستغرام ↖</a></div>
+    </article>
+    <article class="slide" style="--bg:#465f52;--fg:#efebe5;--ar:1">
+      <div class="pic"><img src="img/flor.webp" width="800" height="800" alt="هوية FLOR: شعار خطي مع أكياس وأكواب" loading="lazy"></div>
+      <div class="txt"><span class="no">05 / 06</span><h3>FLOR</h3><span class="ar">فلور · كافيه</span>
+        <p class="q">الشعار مستوحى من اسم Flor، يعني زهرة. خط ناعم وهندسي يدمج بين الحروف والزهور.</p>
+        <a class="btn go" href="https://www.instagram.com/p/DLvDUittaGa/">شوف المشروع على إنستغرام ↖</a></div>
+    </article>
+    <article class="slide" style="--bg:#5a2f22;--fg:#fdeab5;--ar:1">
+      <div class="pic"><img src="img/caraza.webp" width="800" height="800" alt="هوية Caraza للحلويات بألوان وردية" loading="lazy"></div>
+      <div class="txt"><span class="no">06 / 06</span><h3>CARAZA</h3><span class="ar">حلويات · هوية بصرية</span>
+        <p class="q">حبة كرز صارت حرف، والحرف صار نمط وعلبة وبطاقة.</p>
+        <a class="btn go" href="https://www.instagram.com/p/DMDT2WtNgor/">شوف المشروع على إنستغرام ↖</a></div>
+    </article>
+  </div>
+  <div class="ctrl" data-for="rail-id">
+    <button type="button" data-dir="-1" aria-label="السلايد السابق">→</button>
+    <button type="button" data-dir="1" aria-label="السلايد التالي">←</button>
+    <span class="count">01 / 06</span>
+    <span class="bar"><i></i></span>
+  </div>
+</section>
+
+<!-- ============ MORE IDENTITIES (grid) ============ -->
+<style>
+.more{padding:0 var(--gut) clamp(70px,10vw,150px)}
+.more h3{font:800 clamp(24px,3.4vw,40px) var(--display);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.2vw,30px)}
+.card{text-decoration:none;display:grid;gap:10px;will-change:transform}
+.card:nth-child(even){transform:translate3d(0,calc(var(--p)*-26px + 22px),0)}
+.card .im{border-radius:18px;overflow:hidden;aspect-ratio:1}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.06) rotate(-1deg)}
+.card b{font:800 17px/1.3 var(--display);display:block}
+.card span{color:var(--mute);font-size:14px}
+@media (min-width:900px){
+ .grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .card:nth-child(even){transform:none}
+ .card:nth-child(5n+2),.card:nth-child(5n+4){transform:translate3d(0,calc(var(--p)*-40px + 40px),0)}
+}
+</style>
+<section class="more" data-scroll>
+  <h3>هويات أخرى من الأرشيف</h3>
+  <div class="grid">
+    <a class="card" href="https://www.instagram.com/p/DMX4OZyNt9Q/"><div class="im"><img src="img/ruqy.webp" width="398" height="398" alt="هوية RUQY" loading="lazy"></div><div><b>RUQY · رقي</b><span>هوية بصرية</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DDIN-woNxfi/"><div class="im"><img src="img/zmord.webp" width="398" height="398" alt="هوية ZMORD" loading="lazy"></div><div><b>ZMORD</b><span>مجوهرات يدوية</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DDPoBF9NI5e/"><div class="im"><img src="img/diraz.webp" width="398" height="398" alt="هوية DIRAZ" loading="lazy"></div><div><b>DIRAZ</b><span>دار أزياء</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DDpT-0NtGiS/"><div class="im"><img src="img/zouin.webp" width="398" height="398" alt="هوية ZOUIN" loading="lazy"></div><div><b>ZOUIN · زوين</b><span>تجميل</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DMx3YkTNHFU/"><div class="im"><img src="img/matcha.webp" width="398" height="398" alt="هوية MATCHA" loading="lazy"></div><div><b>MATCHA</b><span>كوفي شوب</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DTvtkl7jcrt/"><div class="im"><img src="img/althaqafa.webp" width="398" height="398" alt="هوية ALTHAQAFA" loading="lazy"></div><div><b>ALTHAQAFA · الثقافة</b><span>هوية بصرية</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DDaBkpYtwPo/"><div class="im"><img src="img/yaman.webp" width="398" height="398" alt="هوية YAMAN" loading="lazy"></div><div><b>YAMAN · يمن</b><span>هوية بصرية</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DDAiqP2N3S4/"><div class="im"><img src="img/cakesmith.webp" width="398" height="398" alt="هوية Cakesmith" loading="lazy"></div><div><b>CAKESMITH</b><span>مخبز وحلويات</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DSScoCmjGlj/"><div class="im"><img src="img/nabella.webp" width="398" height="398" alt="هوية NABELLA" loading="lazy"></div><div><b>NABELLA</b><span>بيوتي</span></div></a>
+    <a class="card" href="https://www.instagram.com/p/DDxAj92smob/"><div class="im"><img src="img/candle.webp" width="398" height="398" alt="هوية Candle Charm" loading="lazy"></div><div><b>CANDLE CHARM</b><span>شموع</span></div></a>
+  </div>
+</section>
+
+<!-- ============ LOGOS (dark, tilted cards) ============ -->
+<style>
+.logos{background:var(--navy);color:#eef0f6;padding:clamp(70px,10vw,150px) var(--gut);overflow:clip}
+.logos .shead{padding:0}
+.logos h2{color:var(--gold-hi)}
+.logos .shead p{color:#b9c0d4}
+.field{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.4vw,34px);padding:10px 0 30px}
+.lg{display:block;border-radius:14px;overflow:hidden;aspect-ratio:1;box-shadow:0 24px 40px -18px rgba(0,0,0,.7);will-change:transform;
+ transform:translate3d(0,calc(var(--p)*var(--k)*1px),0) rotate(var(--r));transition:rotate .35s,scale .35s}
+.lg img{width:100%;height:100%;object-fit:cover}
+.lg:hover,.lg:focus-visible{rotate:calc(var(--r)*-1);scale:1.08;z-index:2;position:relative}
+.lg:nth-child(3n+1){--r:-5deg;--k:22}
+.lg:nth-child(3n+2){--r:4deg;--k:-30;margin-top:20px}
+.lg:nth-child(3n){--r:-2deg;--k:40}
+.lg:nth-child(4n){--r:7deg}
+.lg:nth-child(5n){--r:-8deg}
+@media (min-width:900px){.field{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+<section class="logos" id="logos" data-scroll>
+  <div class="shead">
+    <p class="lat">Logo design</p>
+    <h2>شعارات</h2>
+    <p>مختارات من الشعارات: كوفي وحروفيات عربية، مونوغرام لاتيني، وشعارات ذهبية.</p>
+  </div>
+  <div class="field">
+    <a class="lg" href="https://www.instagram.com/p/DCtpm_kq7HW/"><img src="img/logo-khraza.webp" width="262" height="262" alt="شعار KHRAZA" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C3BH5phsb3t/"><img src="img/logo-abali.webp" width="262" height="262" alt="شعار ABALI" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C6HDfrftjuY/"><img src="img/logo-khsof.webp" width="262" height="262" alt="شعار KHSOF" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/CxGQRxSNhAm/"><img src="img/logo-mayar.webp" width="262" height="262" alt="شعار MAYAR" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/DCwjyuMNEIB/"><img src="img/logo-puumalinen.webp" width="262" height="262" alt="شعار Puumalinen Oy" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C2k0wZMMPei/"><img src="img/logo-tagrid.webp" width="262" height="262" alt="شعار TAGRID" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/DC6OYxltq-B/"><img src="img/logo-steak.webp" width="262" height="262" alt="شعار مطعم ستيك" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C5gfTOisLiL/"><img src="img/logo-rglux.webp" width="262" height="262" alt="شعار RGLUX Decor" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C1FTIRAMWkj/"><img src="img/logo-zeina.webp" width="262" height="262" alt="شعار ZEINA Diamond" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/CxLf8sXsRV3/"><img src="img/logo-katrina.webp" width="262" height="262" alt="شعار Katrina" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C5yvc7GME9i/"><img src="img/logo-smile.webp" width="262" height="262" alt="شعار Smile Portrait" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C4So3v3sviP/"><img src="img/logo-soha.webp" width="262" height="262" alt="شعار Soha Ghawi" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/Cwf6KPms4y0/"><img src="img/logo-aseel.webp" width="262" height="262" alt="شعار ASeeL" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C6WfIQNNjbw/"><img src="img/logo-lasta.webp" width="262" height="262" alt="شعار Lasta Wahdak" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C3Pzcx-NjvG/"><img src="img/logo-christeen.webp" width="262" height="262" alt="شعار Christeen Nakhle" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/Cwa0k0eshLa/"><img src="img/logo-todent.webp" width="262" height="262" alt="شعار T-ODENT" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/C0ourM-tYGF/"><img src="img/logo-rose.webp" width="262" height="262" alt="شعار Rose by Rajaa" loading="lazy"></a>
+    <a class="lg" href="https://www.instagram.com/p/CvpxpnKMoOZ/"><img src="img/logo-alfaisal.webp" width="262" height="262" alt="شعار Al Faisal" loading="lazy"></a>
+  </div>
+</section>
+
+<!-- ============ MOTION (reels) ============ -->
+<style>
+.motion{padding:clamp(60px,9vw,130px) 0;overflow-x:clip}
+.mq{white-space:nowrap;direction:ltr;font:900 clamp(64px,16vw,230px)/1.05 var(--display);will-change:transform;transform:translate3d(calc(var(--p)*var(--dir)*14vw - 12vw),0,0)}
+.mq.b{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.motion .shead{margin-top:clamp(24px,4vw,50px)}
+.motion h2{font-size:clamp(30px,5vw,60px)}
+.reel{flex:0 0 auto;min-width:0;width:clamp(160px,44vw,230px);scroll-snap-align:center;text-decoration:none;display:grid;gap:10px}
+.reel .cv{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:9/16;background:var(--navy)}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.reel:hover img{transform:scale(1.07)}
+.reel .pl{position:absolute;inset-inline-start:12px;bottom:12px;width:42px;height:42px;border-radius:50%;background:var(--paper);display:grid;place-items:center;transition:transform .25s}
+.reel:hover .pl{transform:scale(1.15)}
+.reel .pl::before{content:"";border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent var(--ink);margin-left:3px}
+.reel b{font:800 15px/1.4 var(--display)}
+.reel span{display:block;color:var(--mute);font-size:13px}
+</style>
+<section class="motion" id="motion" data-scroll>
+  <div class="mq" style="--dir:1" aria-hidden="true">MOTION · LOGO ANIMATION · MOTION · LOGO ANIMATION</div>
+  <div class="mq b" style="--dir:-1" aria-hidden="true">SKETCH · REELS · SKETCH · REELS · SKETCH · REELS</div>
+  <div class="shead">
+    <h2>الهوية بالحركة</h2>
+    <p>من رسم الفكرة على الورق، لبناء الهوية، لتحريكها وإعطائها حياة. كل فيديو بيفتح على إنستغرام.</p>
+  </div>
+  <div class="rail" id="rail-reels" tabindex="0" aria-label="فيديوهات الموشن">
+    <a class="reel" href="https://www.instagram.com/reel/DgnjjJdxCur/"><div class="cv"><img src="img/reel-work.webp" width="262" height="468" alt="غلاف فيديو This is my work" loading="lazy"><i class="pl"></i></div><div><b>This is my work</b><span>شوريل</span></div></a>
+    <a class="reel" href="https://www.instagram.com/reel/Df5BgRfNsJI/"><div class="cv"><img src="img/reel-janat.webp" width="262" height="468" alt="غلاف فيديو JANAT" loading="lazy"><i class="pl"></i></div><div><b>JANAT</b><span>Typography meets motion</span></div></a>
+    <a class="reel" href="https://www.instagram.com/reel/DgiGaJxshQ9/"><div class="cv"><img src="img/reel-milaa.webp" width="262" height="468" alt="غلاف فيديو رسم شعار MILAA" loading="lazy"><i class="pl"></i></div><div><b>MILAA</b><span>بناء الشعار</span></div></a>
+    <a class="reel" href="https://www.instagram.com/reel/DgDAnSgtqpQ/"><div class="cv"><img src="img/reel-turath.webp" width="262" height="468" alt="غلاف فيديو TURATH" loading="lazy"><i class="pl"></i></div><div><b>TURATH</b><span>قصة الهوية</span></div></a>
+    <a class="reel" href="https://www.instagram.com/reel/DMdkhgcM5Pk/"><div class="cv"><img src="img/reel-ruqy.webp" width="262" height="468" alt="غلاف فيديو تحريك شعار RUQY" loading="lazy"><i class="pl"></i></div><div><b>RUQY</b><span>تحريك شعار</span></div></a>
+    <a class="reel" href="https://www.instagram.com/reel/Df2ncVDtpZb/"><div class="cv"><img src="img/reel-back.webp" width="262" height="468" alt="غلاف فيديو قلم رصاص يرسم" loading="lazy"><i class="pl"></i></div><div><b>مرحلة جديدة</b><span>من الفكرة للحركة</span></div></a>
+    <a class="reel" href="https://www.instagram.com/reel/C0zgk6UsOWT/"><div class="cv"><img src="img/reel-anim.webp" width="262" height="468" alt="غلاف فيديو Logo Animation" loading="lazy"><i class="pl"></i></div><div><b>Logo Animation</b><span>After Effects</span></div></a>
+    <a class="reel" href="https://www.instagram.com/reel/C6UQ9A6MDwg/"><div class="cv"><img src="img/reel-sketch.webp" width="262" height="468" alt="غلاف فيديو سكتش على دفتر" loading="lazy"><i class="pl"></i></div><div><b>Sketch</b><span>الرسم قبل التصميم</span></div></a>
+    <a class="reel" href="https://www.instagram.com/reel/C4VsT_jNK43/"><div class="cv"><img src="img/reel-procreate.webp" width="262" height="468" alt="غلاف فيديو رسم شعار على التابلت" loading="lazy"><i class="pl"></i></div><div><b>Sketch logo with me</b><span>Procreate</span></div></a>
+  </div>
+  <div class="ctrl" data-for="rail-reels">
+    <button type="button" data-dir="-1" aria-label="الفيديو السابق">→</button>
+    <button type="button" data-dir="1" aria-label="الفيديو التالي">←</button>
+    <span class="count">01 / 09</span>
+    <span class="bar"><i></i></span>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<style>
+.services{padding:clamp(50px,8vw,120px) var(--gut) clamp(70px,10vw,140px);text-align:center}
+.services h2{margin-bottom:clamp(28px,4vw,56px)}
+.sv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,26px);max-width:1180px;margin:0 auto;text-align:start}
+.svc{background:#fff;border-radius:20px;padding:10px 10px 18px;display:grid;gap:12px;align-content:start;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;box-shadow:0 1px 0 var(--line)}
+.svc:hover{transform:translateY(-8px) rotate(-1.2deg);box-shadow:0 26px 40px -24px rgba(12,26,58,.45)}
+.svc:nth-child(even):hover{transform:translateY(-8px) rotate(1.2deg)}
+.svc .im{border-radius:13px;overflow:hidden;aspect-ratio:4/5}
+.svc img{width:100%;height:100%;object-fit:cover}
+.svc b{font:800 clamp(16px,2vw,21px)/1.35 var(--display);padding:0 6px}
+.svc p{font-size:14.5px;line-height:1.65;color:var(--mute);padding:0 6px}
+@media (min-width:900px){.sv{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section class="services" id="services">
+  <h2>بشو بقدر أساعدك؟</h2>
+  <div class="sv">
+    <div class="svc"><div class="im"><img src="img/reel-ruqy.webp" width="262" height="468" alt="" loading="lazy"></div><b>تصميم شعار</b><p>شعار مرسوم من أول سكتش على الورق لحد الملف النهائي.</p></div>
+    <div class="svc"><div class="im"><img src="img/turath.webp" width="800" height="988" alt="" loading="lazy"></div><b>هوية بصرية كاملة</b><p>ألوان، نمط، بطاقات، تغليف وتطبيقات بتخلّي البراند واحد بكل مكان.</p></div>
+    <div class="svc"><div class="im"><img src="img/reel-janat.webp" width="262" height="468" alt="" loading="lazy"></div><b>موشن وتحريك شعار</b><p>من هوية ثابتة لتجربة بصرية بتنبض بالحياة.</p></div>
+    <div class="svc"><div class="im"><img src="img/reel-turath.webp" width="262" height="468" alt="" loading="lazy"></div><b>إعلانات وسوشال ميديا</b><p>بوستات وستوريات وإعلانات بصرية بنفس روح الهوية.</p></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.contact{background:var(--gold-hi);color:var(--navy);padding:clamp(64px,10vw,140px) var(--gut) 34px;display:grid;gap:clamp(40px,7vw,90px)}
+.cin{display:grid;gap:22px;justify-items:start}
+.contact h2{font-size:clamp(36px,9.5vw,150px);line-height:1.1}
+.contact .big{font-size:clamp(17px,2vw,22px);padding:18px 32px}
+.clinks{display:flex;flex-wrap:wrap;gap:10px 26px;font:500 16px var(--display)}
+.clinks a{text-underline-offset:5px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-top:1.5px solid rgba(10,21,49,.3);padding-top:18px;font-size:14px}
+.foot .brand img{width:38px;height:38px}
+</style>
+<footer class="contact" id="contact">
+  <div class="cin">
+    <p class="lat">Let's work</p>
+    <h2>مشروعك القادم؟<br>راسلني.</h2>
+    <a class="btn fill big" href="https://ig.me/m/abd.design.24">راسلني DM على إنستغرام</a>
+    <div class="clinks">
+      <a href="https://www.instagram.com/abd.design.24/" dir="ltr">Instagram @abd.design.24</a>
+      <a href="https://www.threads.com/@abd.design.24" dir="ltr">Threads @abd.design.24</a>
+    </div>
+  </div>
+  <div class="foot">
+    <a class="brand" href="#top"><img src="img/avatar.webp" width="240" height="240" alt=""><span class="lat">abd.design</span></a>
+    <span>كل الأعمال من تصميم عبد الرحمن</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  var hero = document.querySelector('.hero');
+  var secs = [].slice.call(document.querySelectorAll('[data-scroll]'));
+  var ticking = false;
+
+  function frame(){
+    ticking = false;
+    var vh = window.innerHeight || root.clientHeight;
+    var y = window.scrollY || root.scrollTop || 0;
+    if (y < hero.offsetHeight + 200) hero.style.setProperty('--sy', y.toFixed(1));
+    for (var i = 0; i < secs.length; i++){
+      var r = secs[i].getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      var p = (vh - r.top) / (vh + r.height);
+      p = Math.max(0, Math.min(1, p)) * 2 - 1;
+      secs[i].style.setProperty('--p', p.toFixed(4));
+    }
+  }
+  function req(){ if (!ticking){ ticking = true; requestAnimationFrame(frame); } }
+  if (!reduce){
+    window.addEventListener('scroll', req, {passive:true});
+    window.addEventListener('resize', req);
+    frame();
+    if (window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+      hero.addEventListener('pointermove', function(e){
+        var b = hero.getBoundingClientRect();
+        hero.style.setProperty('--mx', ((e.clientX - b.left) / b.width * 2 - 1).toFixed(3));
+        hero.style.setProperty('--my', ((e.clientY - b.top) / b.height * 2 - 1).toFixed(3));
+      });
+    }
+  }
+
+  // Carousels: native scroll-snap rails with buttons, arrow keys and a counter.
+  [].forEach.call(document.querySelectorAll('.ctrl'), function(ctrl){
+    var rail = document.getElementById(ctrl.getAttribute('data-for'));
+    var items = [].slice.call(rail.children);
+    var count = ctrl.querySelector('.count'), bar = ctrl.querySelector('.bar i');
+    var n = items.length, cur = 0, t = null;
+    function pad(v){ return (v < 10 ? '0' : '') + v; }
+    function nearest(){
+      var rr = rail.getBoundingClientRect(), mid = rr.left + rr.width / 2, best = 0, bd = Infinity;
+      items.forEach(function(el, i){
+        var b = el.getBoundingClientRect(), d = Math.abs(b.left + b.width / 2 - mid);
+        if (d < bd){ bd = d; best = i; }
+      });
+      return best;
+    }
+    function paint(){
+      cur = nearest();
+      count.textContent = pad(cur + 1) + ' / ' + pad(n);
+      bar.style.setProperty('--f', ((cur + 1) / n).toFixed(3));
+    }
+    function go(d){
+      var i = Math.max(0, Math.min(n - 1, nearest() + d));
+      var el = items[i], rr = rail.getBoundingClientRect(), b = el.getBoundingClientRect();
+      rail.scrollBy({left: (b.left + b.width / 2) - (rr.left + rr.width / 2), behavior: reduce ? 'auto' : 'smooth'});
+    }
+    rail.addEventListener('scroll', function(){ clearTimeout(t); t = setTimeout(paint, 60); }, {passive:true});
+    ctrl.addEventListener('click', function(e){
+      var b = e.target.closest('button'); if (b) go(+b.getAttribute('data-dir'));
+    });
+    rail.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowLeft'){ e.preventDefault(); go(1); }
+      if (e.key === 'ArrowRight'){ e.preventDefault(); go(-1); }
+    });
+    paint();
+  });
+})();
+</script>
+</body>
+</html>
